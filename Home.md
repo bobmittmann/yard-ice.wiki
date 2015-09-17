@@ -26,6 +26,8 @@ This is not a software only project, the hardware platform is also provided. The
 
 ## Documentation
 
+![ThinkOS](https://github.com/bobmittmann/yard-ice/blob/master/doc/img/thinkos76x32.png)
+
 ---
 
 October 07-2013:

@@ -1,2 +1,2 @@
-Hardware
-Releases
+* Hardware
+* Releases

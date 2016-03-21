@@ -10,5 +10,5 @@ Also there is no point of creating a "Start Menu" folder. Disable this option by
 
 See also:
 
-* [[GNU CoreUtils for Windows]]
+* [[GNU Core Utils for Windows]]
 * [[GNU Toolchain for ARM Processors]]

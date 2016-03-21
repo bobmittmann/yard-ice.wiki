@@ -4,8 +4,11 @@ Download the GNU Make package: <http://sourceforge.net/projects/gnuwin32/files/m
 
 Run the downloaded program "make-3.81.exe" and follow the installation steps. 
 
-Install on the same folder as the GCC Toolchain  so you won't need to modify your path. During the installation in the "Select Destination Location:" page select: "C:\Program Files (x86)\GNU Tools ARM Embedded\4.9 2015q2" in the text box.
+Install on the same folder as the GCC Toolchain  so you won't need to modify your path. During the installation in the "Select Destination Location:" page select: _**"C:\Program Files (x86)\GNU Tools ARM Embedded\5.2 2015q4"**_ in the text box.
 
 Also there is no point of creating a "Start Menu" folder. Disable this option by checking the "Don't create a Start Menu folder" in the page: "Select Start Menu Folder". 
 
-GNU CoreUtils for Windows
+See also:
+
+* [[GNU CoreUtils for Windows]]
+* [[GNU Toolchain for ARM Processors]]

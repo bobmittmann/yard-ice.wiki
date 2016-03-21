@@ -3,11 +3,9 @@ Download and install the GNU Toolchain for ARM Processros from the site: <https:
 
 <https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q3-update/+download/gcc-arm-none-eabi-4_9-2015q3-20150921-win32.exe>
 
-Run the downloaded file (**gcc-arm-none-eabi-4_9-2015q3-20150921-win32.exe**) to start the installation.
-
-In the next steps use the default values suggested by the wizard installer.
-
-In the last screen, after the files were copied, select the "Add path to environment variable" option. 
+1. Run the downloaded file (**gcc-arm-none-eabi-4_9-2015q3-20150921-win32.exe**) to start the installation.
+1. In the next steps use the default values suggested by the wizard installer.
+1. In the last screen, after the files were copied, select the "**Add path to environment variable**" option. 
 
 See also:
 

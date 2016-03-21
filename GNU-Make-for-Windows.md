@@ -2,7 +2,7 @@ Make is a tool which controls the generation of executables and other non-source
 
 Download the GNU Make package: <http://sourceforge.net/projects/gnuwin32/files/make/3.81/make-3.81.exe/download>
 
-Run the downloaded program "make-3.81.exe" and follow the installation steps. 
+Run the downloaded program (**make-3.81.exe**) and follow the installation steps. 
 
 Install on the same folder as the GCC Toolchain  so you won't need to modify your path. During the installation in the "Select Destination Location:" page select: _**"C:\Program Files (x86)\GNU Tools ARM Embedded\5.2 2015q4"**_ in the text box.
 

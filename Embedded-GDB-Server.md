@@ -1,0 +1,1 @@
+TODO: describe the embedded GDB server

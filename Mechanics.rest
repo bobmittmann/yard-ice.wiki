@@ -39,11 +39,9 @@ Assembly Views
     :align: center
     :alt: YARD-ICE Front
 
-
-
 TODO
 ####
 
-Pictures of the BOX
-Screws info
-Cutting drawings
+* Pictures of the BOX
+* Screws info
+* Cutting drawings

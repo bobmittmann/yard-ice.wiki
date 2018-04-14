@@ -1,0 +1,1 @@
+The TFTP protocol is the simplest way of uploading to and downloading from the target platform.

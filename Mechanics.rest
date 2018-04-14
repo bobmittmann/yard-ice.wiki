@@ -2,7 +2,7 @@ Enclosure
 #########
 
 .. image:: img/yard-ice-perspective.jpg
-    :width: 200px
+    :width: 100px
     :align: center
     :height: 100px
     :alt: YARD-ICE perspective view

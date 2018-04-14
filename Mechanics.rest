@@ -4,6 +4,7 @@ Enclosure
 .. image:: img/yard-ice-perspective.jpg
     :width: 200px
     :align: center
+    :height: 100px
     :alt: YARD-ICE perspective view
 
 The YARD-ICE PCB was designed to fit in a standard plastic enclosure you can buy on-line from DigiKey or Mouser.

@@ -1,0 +1,1 @@
+TODO: Describe the serial over TCP option.

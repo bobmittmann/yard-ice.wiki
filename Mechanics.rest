@@ -1,6 +1,6 @@
 Enclosure
 
-.. image:: ../img/yard-ice-perspective.jpg
+.. image:: img/yard-ice-perspective.jpg
 
 [[yard-ice-perspective|img/yard-ice-perspective.jpg]]
 
